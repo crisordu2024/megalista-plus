@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090817">
+<meta name="description" content="Descarga oficial de MEGALISTA PLUS">
+<title>MEGALISTA PLUS | Descarga oficial</title>
+
+<style>
+:root {
+  --bg:#090817;
+  --panel:#17142b;
+  --purple:#8b5cf6;
+  --cyan:#22d3ee;
+  --white:#fff;
+  --muted:#b9b5d0;
+}
+* {box-sizing:border-box}
+body {
+  margin:0;
+  background:radial-gradient(ellipse at 15% 0%,#30205c,transparent 38%),
+  radial-gradient(ellipse at 90% 25%,#123b55,transparent 32%),var(--bg);
+  color:var(--white);
+  font-family:Arial,Helvetica,sans-serif;
+  line-height:1.55;
+}
+.wrap {width:min(1100px,92%);margin:auto}
+.top {
+  padding:22px 0;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+}
+.brand {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-weight:900;
+  font-size:1.2rem;
+}
+.brand img {
+  width:52px;height:52px;
+  object-fit:contain;
+  border-radius:12px;
+}
+.brand span {color:var(--cyan)}
+.hero {padding:65px 0 45px;text-align:center}
+.eyebrow {
+  display:inline-block;
+  border:1px solid #8063ce;
+  background:#251c46;
+  color:#d9ccff;
+  padding:7px 15px;
+  border-radius:50px;
+  font-size:.8rem;
+  font-weight:bold;
+  letter-spacing:1px;
+}
+.hero h1 {
+  font-size:clamp(2.2rem,7vw,4.7rem);
+  line-height:1.05;
+  margin:22px auto 16px;
+}
+.shine {
+  background:linear-gradient(90deg,#fff,#bba4ff,#62e8f7);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+.hero p {
+  color:var(--muted);
+  max-width:680px;
+  margin:0 auto 28px;
+  font-size:1.08rem;
+}
+.actions {
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:13px;
+}
+.btn {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  text-decoration:none;
+  border:0;
+  border-radius:13px;
+  padding:14px 21px;
+  font-weight:800;
+  cursor:pointer;
+  min-height:50px;
+  transition:.2s;
+}
+.btn:hover {transform:translateY(-2px);filter:brightness(1.1)}
+.primary {
+  background:linear-gradient(110deg,var(--purple),#5543d8);
+  color:white;
+}
+.secondary {
+  background:linear-gradient(110deg,#0e7896,#1762a9);
+  color:white;
+}
+.outline {
+  border:1px solid #7666a8;
+  background:#211c3a;
+  color:white;
+}
+section {padding:34px 0}
+.section-title {
+  text-align:center;
+  font-size:clamp(1.6rem,4vw,2.4rem);
+  margin:0 0 10px;
+}
+.section-sub {
+  text-align:center;
+  color:var(--muted);
+  margin:0 auto 26px;
+  max-width:700px;
+}
+.grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+}
+.card {
+  background:linear-gradient(145deg,#1c1934,#111020);
+  border:1px solid #403565;
+  border-radius:20px;
+  padding:25px;
+  box-shadow:0 16px 40px #0003;
+}
+.icon {font-size:2rem;margin-bottom:8px}
+.card h3 {margin:4px 0 8px;font-size:1.25rem}
+.card p {color:var(--muted);margin:0 0 18px}
+.card .btn {width:100%}
+.code-box {
+  display:none;
+  margin-top:15px;
+  padding:14px;
+  background:#090817;
+  border:1px dashed #7e6ac2;
+  border-radius:12px;
+  text-align:center;
+}
+.code-value {
+  font-size:1.8rem;
+  letter-spacing:4px;
+  font-weight:900;
+  color:#72e8f5;
+}
+.status {
+  display:inline-flex;
+  border-radius:50px;
+  padding:7px 13px;
+  font-size:.82rem;
+  font-weight:900;
+  letter-spacing:.7px;
+}
+.available {
+  background:#123d32;
+  color:#8cf3c6;
+  border:1px solid #247a5b;
+}
+.unavailable {
+  background:#44202a;
+  color:#ffb5c0;
+  border:1px solid #944355;
+}
+.credentials {
+  display:none;
+  margin-top:18px;
+  background:#0b0a18;
+  border:1px solid #51427e;
+  border-radius:14px;
+  padding:16px;
+}
+.cred-row {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding:9px 0;
+  border-bottom:1px solid #29243f;
+}
+.cred-row code {
+  color:#8eeefa;
+  overflow-wrap:anywhere;
+}
+.copy-all {margin-top:14px;width:100%}
+.notice {
+  font-size:.9rem;
+  color:var(--muted);
+  background:#201a36;
+  border-left:3px solid var(--purple);
+  padding:13px 15px;
+  border-radius:8px;
+  margin-top:18px;
+}
+.steps {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:14px;
+}
+.step {
+  background:#17142b;
+  border:1px solid #373052;
+  border-radius:14px;
+  padding:17px;
+}
+footer {
+  text-align:center;
+  padding:35px 0 45px;
+  color:var(--muted);
+  border-top:1px solid #28233d;
+  margin-top:30px;
+}
+footer strong {color:white}
+@media(max-width:760px) {
+  .grid,.steps {grid-template-columns:1fr}
+  .hero {padding:42px 0 28px}
+  .card {padding:21px}
+}
+</style>
+</head>
+
+<body>
+
+<header class="wrap top">
+  <div class="brand">
+    <img src="https://panelvip.streamscodigos.online/assets/megalista-logo.webp" alt="MEGALISTA PLUS">
+    <div>MEGA<span>LISTA</span> PLUS</div>
+  </div>
+  <a class="btn outline" href="#descargas">DESCARGAR</a>
+</header>
+
+<main>
+
+<section class="hero wrap">
+  <span class="eyebrow">TU ENTRETENIMIENTO COMIENZA AQUÍ</span>
+
+  <h1>
+    TODO LO QUE TE GUSTA.<br>
+    <span class="shine">EN UN SOLO LUGAR.</span>
+  </h1>
+
+  <p>
+    Descarga MEGALISTA PLUS desde nuestro enlace oficial
+    y consulta las promociones de acceso gratuito de 24 horas.
+  </p>
+
+  <div class="actions">
+    <a class="btn primary"
+       href="https://github.com/crisordu2024/accion.peliculas/releases/download/premium/megalistaplus.apk">
+       ⬇ DESCARGAR MEGALISTA PLUS
+    </a>
+
+    <a class="btn secondary" href="#codigo">
+      CÓDIGO DOWNLOADER
+    </a>
+  </div>
+</section>
+
+<section class="wrap" id="descargas">
+
+<h2 class="section-title">ACCEDE A MEGALISTA PLUS</h2>
+<p class="section-sub">
+Descarga la aplicación o consulta el código para Downloader.
+</p>
+
+<div class="grid">
+
+  <!-- CÓDIGO DOWNLOADER -->
+  <article class="card" id="codigo">
+    <div class="icon">📺</div>
+    <h3>Código Downloader</h3>
+    <p>
+      Consulta y copia el código para descargar
+      la aplicación mediante Downloader.
+    </p>
+
+    <button class="btn secondary" type="button" id="showCode">
+      MOSTRAR CÓDIGO
+    </button>
+
+    <div class="code-box" id="codeBox">
+      <div class="code-value">1608182</div>
+      <button class="btn primary" type="button"
+              id="copyCode" style="width:100%;margin-top:12px">
+        COPIAR CÓDIGO
+      </button>
+    </div>
+  </article>
+
+  <!-- DESCARGA APK -->
+  <article class="card">
+    <div class="icon">🚀</div>
+    <h3>Descarga directa</h3>
+    <p>
+      Descarga el archivo APK desde el enlace
+      de publicación de MEGALISTA PLUS.
+    </p>
+
+    <a class="btn primary"
+       href="https://github.com/crisordu2024/accion.peliculas/releases/download/premium/megalistaplus.apk">
+       DESCARGAR APK
+    </a>
+  </article>
+
+  <!-- CUENTA GRATIS -->
+  <article class="card">
+    <div class="icon">🎁</div>
+    <h3>Cuenta gratis 24 horas</h3>
+    <p>
+      Comprueba si hay una cuenta promocional
+      publicada por el administrador.
+    </p>
+
+    <div id="statusArea">
+      <span class="status unavailable">● NO DISPONIBLE</span>
+    </div>
+
+    <div class="credentials" id="credentials">
+      <div class="cred-row">
+        <strong>Usuario</strong>
+        <code id="freeUser"></code>
+      </div>
+
+      <div class="cred-row">
+        <strong>Contraseña</strong>
+        <code id="freePass"></code>
+      </div>
+
+      <button class="btn primary copy-all"
+              id="copyCredentials" type="button">
+        COPIAR CREDENCIALES
+      </button>
+    </div>
+
+    <div class="notice">
+      Las cuentas gratuitas no están siempre disponibles.
+      Su entrega depende de promociones y de la decisión
+      del administrador.
+    </div>
+  </article>
+
+</div>
+</section>
+
+<section class="wrap">
+  <h2 class="section-title">CÓMO INSTALAR EL APK EN ANDROID</h2>
+
+  <p class="section-sub">
+    Al descargar una aplicación fuera de Google Play,
+    Android puede solicitar autorización para instalarla.
+  </p>
+
+  <div class="steps">
+    <div class="step">
+      Pulsa <strong>Descargar APK</strong> y espera
+      a que termine la descarga.
+    </div>
+
+    <div class="step">
+      Abre el archivo desde la carpeta
+      <strong>Descargas</strong> o desde tu gestor de archivos.
+    </div>
+
+    <div class="step">
+      Si Android lo solicita, entra en Ajustes y permite
+      temporalmente <strong>Instalar aplicaciones desconocidas</strong>
+      para el navegador o gestor que utilizaste.
+    </div>
+
+    <div class="step">
+      Confirma la instalación. Después puedes volver
+      a Ajustes y desactivar ese permiso.
+    </div>
+  </div>
+
+  <div class="notice">
+    Seguridad: descarga el APK únicamente desde el enlace indicado,
+    revisa los permisos que solicita y utiliza Google Play Protect
+    para analizarlo. No es posible garantizar que un archivo esté
+    libre de amenazas solo por estar publicado en esta página.
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong>MEGALISTA PLUS</strong><br>
+    100% entretenimiento. Tu experiencia empieza aquí.
+  </div>
+</footer>
+
+<script>
+
+/*
+=========================================
+ADMINISTRADOR: CONFIGURACIÓN DE CUENTA
+=========================================
+
+Para publicar una cuenta gratuita, escribe
+el usuario y la contraseña entre las comillas.
+
+Para retirar la cuenta, deja ambos campos vacíos.
+
+IMPORTANTE:
+Las credenciales escritas aquí serán visibles
+para cualquier visitante de la página.
+*/
+
+const FREE_ACCOUNT = {
+  username: "",
+  password: ""
+};
+
+// MOSTRAR U OCULTAR CÓDIGO
+const showCode = document.getElementById("showCode");
+const codeBox = document.getElementById("codeBox");
+
+showCode.addEventListener("click", () => {
+  codeBox.style.display =
+    codeBox.style.display === "block" ? "none" : "block";
+
+  showCode.textContent =
+    codeBox.style.display === "block"
+      ? "OCULTAR CÓDIGO"
+      : "MOSTRAR CÓDIGO";
+});
+
+// FUNCIÓN PARA COPIAR
+async function copyText(value) {
+  try {
+    await navigator.clipboard.writeText(value);
+    alert("Copiado correctamente.");
+  } catch (e) {
+    const area = document.createElement("textarea");
+    area.value = value;
+    document.body.appendChild(area);
+    area.select();
+    document.execCommand("copy");
+    area.remove();
+    alert("Texto copiado.");
+  }
+}
+
+document.getElementById("copyCode").addEventListener("click", () => {
+  copyText("1608182");
+});
+
+// ESTADO AUTOMÁTICO DE LA CUENTA
+const hasAccount =
+  FREE_ACCOUNT.username.trim() !== "" &&
+  FREE_ACCOUNT.password.trim() !== "";
+
+if (hasAccount) {
+  document.getElementById("statusArea").innerHTML =
+    '<span class="status available">● DISPONIBLE</span>';
+
+  document.getElementById("freeUser").textContent =
+    FREE_ACCOUNT.username;
+
+  document.getElementById("freePass").textContent =
+    FREE_ACCOUNT.password;
+
+  document.getElementById("credentials").style.display = "block";
+}
+
+// COPIAR CREDENCIALES
+document.getElementById("copyCredentials").addEventListener("click", () => {
+  copyText(
+    "Usuario: " + FREE_ACCOUNT.username +
+    "\nContraseña: " + FREE_ACCOUNT.password
+  );
+});
+
+</script>
+
+</body>
+</html>
